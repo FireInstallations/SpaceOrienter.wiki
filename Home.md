@@ -18,7 +18,7 @@ test1
   * [Expert mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Expert-mode)
   * [Auto Value mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Auto-value-mode)
 
-## ArduIno
+## Arduino
 Test3
 
-## Exel/Twedge
+## Excel/Twedge
