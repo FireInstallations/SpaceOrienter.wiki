@@ -1,12 +1,12 @@
-# SpaceOrienter
+## SpaceOrienter
 
-## General
+### General
 
-## App
+### App
 * Build
 * Config
   * [Portable mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Portable-Mode)
 
-## ArduIno
+### ArduIno
 
-## Exel/TWedge 
+### Exel/TWedge 
