@@ -1,7 +1,6 @@
 You can help to complete this wiki:
 * Add Pictures
 * Link General
-* Manual value editing
 * Link Connections
 * Link Connect automatic  
 * Link Comport
@@ -26,8 +25,7 @@ You can help to complete this wiki:
 While expert mode is active, you will have access to more configurations:
 
 **General ("Allgemein")**
- * Manual value editing
-
+ * [Auto value mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Auto-value-mode)
 **Connections ("Verbindung")**
  * Connect automatic 
  * Editing the comport
