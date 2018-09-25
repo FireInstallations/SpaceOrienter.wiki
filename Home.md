@@ -12,8 +12,8 @@ ToDo:
 test1
 
 ## App
- * Build
- * Configuration
+* Build
+* Configuration
   * [Portable mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Portable-Mode)
   * [Expert mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Expert-mode)
   * [Auto Value mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Auto-value-mode)
