@@ -1,5 +1,3 @@
-# Portable Mode
-
 You can help to complete this wiki:
  * Link App
  * Link configuration
