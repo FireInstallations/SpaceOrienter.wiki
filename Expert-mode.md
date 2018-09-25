@@ -26,6 +26,7 @@ While expert mode is active, you will have access to more configurations:
 
 **General ("Allgemein")**
  * [Auto value mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Auto-value-mode)
+
 **Connections ("Verbindung")**
  * Connect automatic 
  * Editing the comport
