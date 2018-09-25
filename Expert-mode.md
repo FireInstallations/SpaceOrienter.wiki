@@ -17,6 +17,7 @@ You can help to complete this wiki:
 * Link Load list
 * Link Config list
 * Link Reset list
+* Ling config Options
 * How to translate rektaszension ?
 
 ***
@@ -52,4 +53,4 @@ And get access to the tab sheets where stars and ephemeris are calculated. Also 
 The expert mode is a configuration of the SpaceOrienter app and is located in Options -> general ("Allgemein").
 
 ## How to activate it?
-You can set it to active by flipping the switch, or alternatively by creating a Options.Space file and insert `"PortableMode": "True"`
+You can set it to active by flipping the switch, or alternatively by creating a Options.Space file and insert `"ExpertMode": "True"`
