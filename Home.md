@@ -12,7 +12,7 @@ ToDo:
 test1
 
 ## App
-* Build
+* [Build](https://github.com/FireInstallations/SpaceOrienter/wiki/Build-the-App)
 * Configuration
   * [Portable mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Portable-Mode)
   * [Expert mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Expert-mode)
