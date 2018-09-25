@@ -9,6 +9,6 @@
   * [Expert mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Expert-mode)
   * [Auto value mode](https://github.com/FireInstallations/SpaceOrienter/wiki/Auto-value-mode)
 
-### ArduIno
+### Arduino
 
 ### Exel/TWedge 
