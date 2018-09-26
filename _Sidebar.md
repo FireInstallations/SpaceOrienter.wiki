@@ -1,6 +1,7 @@
 ## SpaceOrienter
 
 ### General
+ * [WMM.COF](https://github.com/FireInstallations/SpaceOrienter/wiki/WMM.COF)
 
 ### App
 * [Build](https://github.com/FireInstallations/SpaceOrienter/wiki/Build-the-App)
