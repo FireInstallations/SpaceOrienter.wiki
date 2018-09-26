@@ -4,12 +4,11 @@ As you can see easily a lot of work is waiting to be done here, you can help to 
 
 ToDo: 
 * general description
-* How to Build
 * How to use
 * specific description
 
 ## General
-test1
+ * [WMM.COF](https://github.com/FireInstallations/SpaceOrienter/wiki/WMM.COF)
 
 ## App
 * [Build](https://github.com/FireInstallations/SpaceOrienter/wiki/Build-the-App)
