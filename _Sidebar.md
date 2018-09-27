@@ -2,6 +2,7 @@
 
 ### General
  * [WMM.COF](https://github.com/FireInstallations/SpaceOrienter/wiki/WMM.COF)
+ * [How to help](https://github.com/FireInstallations/SpaceOrienter/wiki/How-to-Help)
 
 ### App
 * [Build](https://github.com/FireInstallations/SpaceOrienter/wiki/Build-the-App)
