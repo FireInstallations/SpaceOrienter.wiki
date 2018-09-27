@@ -10,7 +10,8 @@ There are so many things to do at code level, functions waiting to get implement
 As well as the wiki, the code needs proofreader and some parts of the code still a clean up. You would make coding much easier and the code itself more understandable.
 
 ### :art: Tester
-You don't know how to code and don't want to 
+You don't know how to code and don't want to write down so much? Maybe you are even a bit creative?
+Test the App and tell what's wrong, what could go better, what's missing.... You are only limited by your imagination!
 
 ### :loudspeaker: You are more like a networker, a social one?
 Bring life to the community and take away the serious, faceless look it has. Help this project to spread around the world! 
